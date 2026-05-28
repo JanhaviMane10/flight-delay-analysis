@@ -1,0 +1,67 @@
+
+AIRLINE DELAY ANALYSIS - FINAL REPORT (v4.0 Enhanced)
+================================================================================
+
+Dataset Information:
+  - Total observations: 15,046
+  - Input file: Airline_Delay_Cause.xlsx
+  - Analysis date: 2025-12-08 16:32:40
+
+Model Performance:
+  - Selected predictors: log_flights, carrier_rate, weather_rate, nas_rate, security_rate, late_rate, cancel_rate, divert_rate, month
+  - Number of predictors: 9
+  - Observations per predictor: 1671.8
+  - R-squared: 0.4316
+  - Adjusted R-squared: 0.4313
+  - RMSE: 11.8871 minutes
+  - MAE: 4.8017 minutes
+  - AIC: 117210.053
+  - BIC: 117286.242
+  - F-statistic: 1268.76
+  - Prob (F-statistic): 0.00e+00
+
+Variance Explained:
+  - 43.13% of variance in average delay is explained by the model
+
+Significant Predictors (α = 0.05):
+  - log_flights: β = -0.067628, p = 3.2397e-01 
+  - carrier_rate: β = 0.102151, p = 0.0000e+00 ***
+  - weather_rate: β = 0.139290, p = 9.1928e-211 ***
+  - nas_rate: β = 0.041476, p = 1.3204e-107 ***
+  - security_rate: β = -0.009689, p = 7.7814e-01 
+  - late_rate: β = 0.087251, p = 0.0000e+00 ***
+  - cancel_rate: β = 0.028840, p = 8.4842e-21 ***
+  - divert_rate: β = 0.002178, p = 7.9318e-01 
+  - month: β = -0.021149, p = 6.2572e-01 
+
+Nested F-Test Results:
+  - M1 → M2: F = 1626.23, p = 1.1102e-16
+  - M2 → M3: F = 0.24, p = 6.2572e-01
+
+Diagnostic Test Results:
+  - Durbin-Watson statistic: 1.9082
+  - Breusch-Pagan p-value: 2.7903e-62
+  - Mean of residuals: 0.000000
+
+VIF Summary:
+  - VIF range: 1.04 to 5.12
+  - Predictors with VIF > 10: 0
+
+Influence Diagnostics:
+  - Influential observations (Cook's D > 0.000266): 398 (2.65%)
+
+Generated Output Files:
+  - Exploratory plots: 4 individual plots + Figure 1 combined
+  - Model diagnostics: 4 individual plots + Figure 2 combined
+  - Correlation analysis: correlation_heatmap.png
+  - Effect sizes: effect_sizes.csv, effect_sizes_plot.png
+  - Coefficient plot: coefficient_plot.png
+  - Performance rankings: carrier_delay_rankings.csv, airport_delay_rankings.csv
+  - Performance visualizations: 2 bar charts
+  - Model comparison: model_comparison.csv
+  - VIF values: vif_values.csv
+  - Influential observations: influential_observations.csv
+  - Assumptions checklist: assumptions_checklist.csv
+
+All results saved to: /Users/dhathrireddy/Downloads/results
+================================================================================
